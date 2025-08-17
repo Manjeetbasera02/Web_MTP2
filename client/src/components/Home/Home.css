@@ -1,0 +1,29 @@
+/* .Home {
+    background-color: rgb(29,30,30);
+    width: 100vw;
+    height: 86vh;
+}
+
+.textbox {
+    text-align: center;
+    padding: 160px 200px;
+    color: white;
+    font-size: 90px;
+} */
+
+
+.Home {
+    background-color: rgb(29,30,30);
+    height: 86vh;
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.textbox {
+    color: white;
+    font-size: 5vw;
+    text-align: center;
+}
